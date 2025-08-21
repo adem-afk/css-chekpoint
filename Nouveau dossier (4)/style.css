@@ -1,0 +1,26 @@
+*{
+  
+  }
+  .navbar img{
+    width: 200px;
+    font-size: 40px;
+ } 
+.navbar{
+  width: 200px;
+  display:flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+}
+ .navbar ul{
+  list-style:none;
+  display: flex;
+  gap: 30px;
+ font-size: 21px
+
+}
+ .section1{
+
+
+
+    
